@@ -1,4 +1,4 @@
-# Vision-to-Code: Core Parsing Engine (MVP)
+# Vision-to-Code: Core Parsing Engine (MVP) 
 
 > **Deployment Notice:** To ensure the security of the proprietary parsing logic and source code, the primary development environment is maintained in a private repository. This public repository serves as the official distribution hub for installation assets, technical documentation, and deployment releases.
 
