@@ -80,7 +80,7 @@ graph TD
 - **Traffic Control:** Implementation of strict API rate-limiting to manage token consumption.
 - **User Persistence:** Creation of isolated workspaces and generation history logs.
 
-### Phase 3: Monetization & Cloud Infrastructure
+### Phase 3: Monetization & Cloud Infrastructure 
 
 - **Subscription Management:** Integration of payment gateways (e.g., Stripe) for tiered access.
 - **Global Scaling:** Migration to advanced cloud infrastructure with edge-network load balancing.
